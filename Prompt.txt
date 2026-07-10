@@ -1,0 +1,372 @@
+# Build CafeSuitsYou – AI-Powered Cafe Discovery Platform for Ahmedabad
+
+I want to build a web application called CafeSuitsYou that helps users find the most suitable cafes in Ahmedabad based on their needs, preferences, mood, and intended activity.
+
+The goal is not to recommend cafes based on user behavior. Instead, the platform should use AI to analyze cafe information and automatically generate detailed cafe attributes. These attributes will then be used by a recommendation engine to match users with the best cafes.
+
+## Core Idea
+
+Most cafe platforms only provide ratings, reviews, and photos.
+
+CafeSuitsYou should answer questions such as:
+
+* Which cafe is best for working remotely?
+* Which cafe is quiet and suitable for studying?
+* Which cafe is aesthetic and Instagram-worthy?
+* Which cafe is budget-friendly?
+* Which cafe allows long stays with a laptop?
+* Which cafe is suitable for meetings?
+* Which cafe is crowded and social?
+
+The platform should recommend the top 3 cafes that best match the user's requirements.
+
+---
+
+# Geographic Scope
+
+Initially support only Ahmedabad, Gujarat.
+
+The architecture should allow future expansion to multiple cities.
+
+---
+
+# Data Sources
+
+## Google Places API
+
+Use Google Places API to fetch:
+
+* Cafe name
+* Address
+* Coordinates
+* Ratings
+* Reviews
+* Photos
+* Opening hours
+* Distance from user
+
+Store this information in the database.
+
+---
+
+# AI-Powered Cafe Analysis
+
+The system should use AI to analyze reviews and photos of each cafe.
+
+The AI's job is NOT to recommend cafes.
+
+The AI's job is to understand cafes and generate structured metadata.
+
+For every cafe, AI should generate:
+
+```json
+{
+  "quietness_score": 8,
+  "crowd_level": 4,
+  "work_friendly_score": 9,
+  "study_friendly_score": 8,
+  "meeting_friendly_score": 7,
+  "wifi_quality_score": 8,
+  "aesthetic_score": 9,
+  "comfort_score": 8,
+  "long_stay_score": 9,
+  "food_quality_score": 8,
+  "budget_category": "medium",
+  "power_outlets": true,
+  "parking_available": true
+}
+```
+
+---
+
+# AI Processing Pipeline
+
+Step 1:
+Fetch reviews and photos from Google Places API.
+
+Step 2:
+Send reviews and image descriptions to an LLM.
+
+Example prompt:
+
+Analyze these cafe reviews and generate scores from 1-10 for:
+
+* Quietness
+* Crowd Level
+* Work Friendliness
+* Study Friendliness
+* WiFi Quality
+* Aesthetic Appeal
+* Seating Comfort
+* Long Stay Suitability
+* Meeting Friendliness
+
+Return JSON only.
+
+Step 3:
+Store generated attributes in the database.
+
+Step 4:
+Periodically re-analyze cafes to keep data updated.
+
+---
+
+# User Experience
+Replace the **User Experience** section with the following:
+
+# User Experience
+
+The platform should not use a chatbot-style question-and-answer flow where users type responses.
+
+Instead, create a simple and intuitive filter-based interface similar to modern travel, hotel, and restaurant discovery platforms.
+
+Users should be able to select filters and instantly receive personalized cafe recommendations.
+
+## Filter Section
+
+### Purpose
+
+Users can select one or more options:
+
+* Work
+* Study
+* Meeting
+* Date
+* Friends Hangout
+* Relaxation
+
+### Budget
+
+* Under ₹300
+* ₹300–₹700
+* ₹700+
+
+### Environment
+
+* Quiet
+* Moderate
+* Lively / Social
+
+### Stay Duration
+
+* 1–2 Hours
+* 3–4 Hours
+* 5–6+ Hours
+
+### Distance
+
+* Within 2 km
+* Within 5 km
+* Within 10 km
+* Any Distance
+
+### WiFi
+
+* Required
+* Not Required
+
+### Charging Points
+
+* Required
+* Not Required
+
+### Parking
+
+* Required
+* Not Required
+
+### Aesthetic Preference
+
+* Doesn't Matter
+* Aesthetic
+* Premium
+* Instagrammable
+
+### Seating Comfort
+
+* Standard
+* Comfortable
+* Highly Comfortable
+
+### Crowd Preference
+
+* Very Quiet
+* Moderately Busy
+* Social & Crowded
+
+## Recommendation Flow
+
+1. User selects filters.
+2. System compares selected filters against cafe attributes stored in the database.
+3. A weighted scoring algorithm calculates the compatibility score for every cafe.
+4. The platform displays the Top 3 Best Matches.
+5. Users can view additional matching cafes ranked by score.
+
+Each recommendation should include:
+
+* Match Percentage
+* Distance
+* Estimated Budget
+* Key Highlights
+* Why It Matches Selected Filters
+* Google Maps Directions
+* Cafe Photos
+
+Example:
+
+**Cafe XYZ — 94% Match**
+
+✓ Quiet Environment
+
+✓ Excellent WiFi
+
+✓ Suitable for 5–6 Hour Work Sessions
+
+✓ Charging Points Available
+
+✓ Within 3 km
+
+The overall experience should be highly visual, fast, mobile-friendly, and require minimal typing from users.
+
+
+
+# Recommendation Engine
+
+Do NOT use machine learning for recommendations.
+
+Use a weighted scoring algorithm.
+
+Example:
+
+Quietness Match = 25 points
+
+Work Friendly Match = 20 points
+
+Budget Match = 15 points
+
+WiFi Match = 15 points
+
+Distance Match = 15 points
+
+Aesthetic Match = 10 points
+
+Total Score = 100
+
+Calculate scores for all cafes and return:
+
+1. Best Match
+2. Second Best Match
+3. Third Best Match
+
+Display match percentages.
+
+Example:
+
+Cafe A – 96% Match
+
+Cafe B – 91% Match
+
+Cafe C – 88% Match
+
+Also explain why each cafe was recommended.
+
+Example:
+
+"Recommended because it is quiet, work-friendly, has reliable WiFi, and supports long working sessions."
+
+---
+
+# Database Design
+
+Each cafe should contain:
+
+* Name
+* Address
+* Latitude
+* Longitude
+* Google Place ID
+* Rating
+* Reviews
+* Photos
+
+AI Generated Fields:
+
+* Quietness Score
+* Crowd Level
+* Work Friendly Score
+* Study Friendly Score
+* Meeting Friendly Score
+* WiFi Quality Score
+* Aesthetic Score
+* Comfort Score
+* Long Stay Score
+* Food Quality Score
+* Budget Category
+* Parking Available
+* Power Outlets Available
+
+---
+
+# Admin Dashboard
+
+Admin should be able to:
+
+* Add cafes
+* Edit cafes
+* Delete cafes
+* Trigger AI analysis
+* View generated scores
+* Manually override scores if needed
+
+---
+
+# Technology Stack
+
+Frontend:
+
+* Next.js
+* React
+* Tailwind CSS
+* ShadCN UI
+
+Backend:
+
+* Node.js
+* Express.js
+
+Database:
+
+* PostgreSQL
+
+Authentication:
+
+* Clerk or Firebase
+
+Maps:
+
+* Google Maps API
+
+AI:
+
+* OpenAI API or Gemini API
+
+Deployment:
+
+* Vercel
+* Railway
+* Supabase PostgreSQL
+
+---
+
+# Future Features
+
+* AI chat assistant
+* Crowd prediction
+* User reviews
+* Personalized profiles
+* Cafe comparison
+* Saved cafes
+* Multi-city support
+* Real-time occupancy estimation
+
+Build a modern, fast, responsive startup-quality application with clean UI/UX and scalable architecture.

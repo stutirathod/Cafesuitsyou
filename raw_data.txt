@@ -1,0 +1,2093 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Asarva Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380004",
+        "suburb": "Dudheshwar",
+        "street": "Sabarmati Riverfront Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5760702,
+        "lat": 23.0431662,
+        "state_code": "GJ",
+        "formatted": "Sabarmati Riverfront Road, Dudheshwar, - 380004, Gujarat, India",
+        "address_line1": "Sabarmati Riverfront Road",
+        "address_line2": "Dudheshwar, - 380004, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.04316615,
+            "lon": 72.5760702,
+            "osm_id": 1214030700,
+            "amenity": "cafe",
+            "building": "yes",
+            "osm_type": "w"
+          }
+        },
+        "place_id": "51cf4c8b55de24524059538bd2ef0c0b3740f00102f9016ca35c4800000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5760702, 23.04316615]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chai Gate!!!",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380043",
+        "suburb": "Kochrab",
+        "street": "Main",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5691606,
+        "lat": 23.0120603,
+        "state_code": "GJ",
+        "formatted": "Chai Gate!!!, Main, Kochrab, - 380043, Gujarat, India",
+        "address_line1": "Chai Gate!!!",
+        "address_line2": "Main, Kochrab, - 380043, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0120603,
+            "lon": 72.5691606,
+            "name": "Chai Gate!!!",
+            "wifi": "yes",
+            "osm_id": 1429887846,
+            "amenity": "cafe",
+            "cuisine": "indian",
+            "osm_type": "n",
+            "cost:coffee": "$2"
+          }
+        },
+        "catering": {
+          "cuisine": "indian"
+        },
+        "place_id": "51feca94206d245240597814426216033740f00103f901665b3a550000000092030c436861692047617465212121"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5691606, 23.0120603]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Cafe Baraco",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380014",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "housenumber": "34",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5505062,
+        "lat": 23.0444534,
+        "state_code": "GJ",
+        "formatted": "The Cafe Baraco, 34, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380014, Gujarat, India",
+        "address_line1": "The Cafe Baraco",
+        "address_line2": "34, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380014, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0444534,
+            "lon": 72.5505062,
+            "city": "ahmedabad",
+            "name": "The Cafe Baraco",
+            "osm_id": 5029238558,
+            "street": "memnagar",
+            "amenity": "cafe",
+            "cuisine": "Multi_Cuisine",
+            "smoking": "outside",
+            "osm_type": "n",
+            "housenumber": 34,
+            "opening_hours": "11:00-01:00",
+            "outdoor_seating": "no"
+          }
+        },
+        "opening_hours": "11:00-01:00",
+        "facilities": {
+          "smoking": true,
+          "outdoor_seating": false
+        },
+        "catering": {
+          "cuisine": "Multi_Cuisine"
+        },
+        "place_id": "51b24f5b7e3b235240592d324b4c610b3740f00103f9011e17c42b0100000092030f54686520436166652042617261636f"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5505062, 23.0444534]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "mocha",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380054",
+        "suburb": "Bodakdev",
+        "street": "Service road - Sarkhej Gandhinagar Highway",
+        "housenumber": "Ground Floor 6-9",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.511298,
+        "lat": 23.0318311,
+        "state_code": "GJ",
+        "formatted": "mocha, Ground Floor 6-9, Service road - Sarkhej Gandhinagar Highway, Bodakdev, - 380054, Gujarat, India",
+        "address_line1": "mocha",
+        "address_line2": "Ground Floor 6-9, Service road - Sarkhej Gandhinagar Highway, Bodakdev, - 380054, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0318311,
+            "lon": 72.511298,
+            "name": "mocha",
+            "osm_id": 9292073782,
+            "amenity": "cafe",
+            "website": "https://www.mocha.co.in/",
+            "osm_type": "n",
+            "postcode": 380054,
+            "housenumber": "Ground Floor 6-9",
+            "opening_hours": "Mo-Su 11:00-23:00"
+          }
+        },
+        "website": "https://www.mocha.co.in/",
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "place_id": "51a7203f1bb920524059e77e3d1526083740f00103f90136cbd929020000009203056d6f636861"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.511298, 23.0318311]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MG Science Canteen",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "St. Xavier's College Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5514151,
+        "lat": 23.0347461,
+        "state_code": "GJ",
+        "formatted": "MG Science Canteen, St. Xavier's College Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "MG Science Canteen",
+        "address_line2": "St. Xavier's College Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "building.commercial",
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.building"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0347461,
+            "lon": 72.55141505,
+            "name": "MG Science Canteen",
+            "osm_id": 404227760,
+            "amenity": "cafe",
+            "building": "retail",
+            "osm_type": "w",
+            "roof:shape": "flat",
+            "roof:material": "concrete",
+            "building:levels": 1
+          }
+        },
+        "building": {
+          "levels": 1,
+          "type": "retail",
+          "roof": {
+            "shape": "flat"
+          }
+        },
+        "place_id": "516c9159624a23524059dd29d31ee5083740f00102f901b0061818000000009203124d4720536369656e63652043616e7465656e"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.55141505, 23.0347461]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cafe Coffee Day",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Chimanlal Girdharlal Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5600005,
+        "lat": 23.0329764,
+        "state_code": "GJ",
+        "formatted": "Cafe Coffee Day, Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Cafe Coffee Day",
+        "address_line2": "Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "catering.cafe.coffee",
+          "catering.cafe.coffee_shop",
+          "internet_access",
+          "internet_access.free"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.contact",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0329764,
+            "lon": 72.5600005,
+            "name": "Cafe Coffee Day",
+            "brand": "Cafe Coffee Day",
+            "phone": "+91 93776 19151",
+            "osm_id": 3242226330,
+            "amenity": "cafe",
+            "cuisine": "coffee_shop",
+            "smoking": "no",
+            "website": "https://www.cafecoffeeday.com/",
+            "operator": "Cafe Coffee Day",
+            "osm_type": "n",
+            "takeaway": "yes",
+            "wheelchair": "no",
+            "opening_hours": "Mo-Su 09:00-23:00",
+            "brand:wikidata": "Q5017235",
+            "internet_access": "no",
+            "internet_access:fee": "no"
+          }
+        },
+        "website": "https://www.cafecoffeeday.com/",
+        "opening_hours": "Mo-Su 09:00-23:00",
+        "brand": "Cafe Coffee Day",
+        "brand_details": {
+          "wikidata": "Q5017235"
+        },
+        "operator": "Cafe Coffee Day",
+        "contact": {
+          "phone": "+91 93776 19151"
+        },
+        "facilities": {
+          "internet_access": false,
+          "wheelchair": false,
+          "smoking": false,
+          "takeaway": true
+        },
+        "catering": {
+          "cuisine": "coffee_shop"
+        },
+        "place_id": "51984f560cd723524059318a2f2471083740f00103f9019a7240c10000000092030f4361666520436f6666656520446179"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5600005, 23.0329764]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fullfills Ahmedabad",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "housenumber": "G2 Yash Aqua",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5486687,
+        "lat": 23.042429,
+        "state_code": "GJ",
+        "formatted": "Fullfills Ahmedabad, G2 Yash Aqua, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Fullfills Ahmedabad",
+        "address_line2": "G2 Yash Aqua, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.042429,
+            "lon": 72.5486687,
+            "city": "Ahmedabad",
+            "name": "Fullfills Ahmedabad",
+            "osm_id": 4797416004,
+            "street": "Vijay Cross Road, Navarangpura",
+            "amenity": "cafe",
+            "cuisine": "pizza",
+            "osm_type": "n",
+            "postcode": 380009,
+            "takeaway": "yes",
+            "housenumber": "G2 Yash Aqua"
+          }
+        },
+        "facilities": {
+          "takeaway": true
+        },
+        "catering": {
+          "cuisine": "pizza"
+        },
+        "place_id": "51afb552631d23524059e8667fa0dc0a3740f00103f90144c2f21d0100000092031346756c6c66696c6c732041686d656461626164"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5486687, 23.042429]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Seva Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Chimanlal Girdharlal Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5603703,
+        "lat": 23.0346667,
+        "state_code": "GJ",
+        "formatted": "Seva Cafe, Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Seva Cafe",
+        "address_line2": "Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0346667,
+            "lon": 72.5603703,
+            "name": "Seva Cafe",
+            "osm_id": 5276640722,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "519509641bdd235240599fc2b6eadf083740f00103f901d225833a01000000920309536576612043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5603703, 23.0346667]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Udipi Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380006",
+        "suburb": "Ambawadi",
+        "street": "Ashram Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.565418,
+        "lat": 23.0144058,
+        "state_code": "GJ",
+        "formatted": "Udipi Cafe, Ashram Road, Ambawadi, Navrangpura - 380006, Gujarat, India",
+        "address_line1": "Udipi Cafe",
+        "address_line2": "Ashram Road, Ambawadi, Navrangpura - 380006, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0144058,
+            "lon": 72.565418,
+            "name": "Udipi Cafe",
+            "osm_id": 5527662869,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "5176a4face2f245240596adf3719b0033740f00103f901157179490100000092030a55646970692043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.565418, 23.0144058]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chocolate Room",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5485324,
+        "lat": 23.0407234,
+        "state_code": "GJ",
+        "formatted": "Chocolate Room, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Chocolate Room",
+        "address_line2": "120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0407234,
+            "lon": 72.5485324,
+            "name": "Chocolate Room",
+            "osm_id": 1313805177,
+            "amenity": "cafe",
+            "osm_type": "n",
+            "cost:coffee": "$3"
+          }
+        },
+        "place_id": "51f8b2a3271b23524059932e47d96c0a3740f00103f90179134f4e0000000092030e43686f636f6c61746520526f6f6d"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5485324, 23.0407234]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cyber Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380014",
+        "suburb": "Usmanpura",
+        "street": "Gujrat vidhyapeeth road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5699576,
+        "lat": 23.0422876,
+        "state_code": "GJ",
+        "formatted": "Cyber Cafe, Gujrat vidhyapeeth road, Usmanpura, Navrangpura - 380014, Gujarat, India",
+        "address_line1": "Cyber Cafe",
+        "address_line2": "Gujrat vidhyapeeth road, Usmanpura, Navrangpura - 380014, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0422876,
+            "lon": 72.5699576,
+            "name": "Cyber Cafe",
+            "osm_id": 695666627,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "51d306712f7a24524059be06335cd30a3740f00103f901c30777290000000092030a43796265722043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5699576, 23.0422876]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Choco drama",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380054",
+        "suburb": "Bodakdev",
+        "street": "Sargam Marg",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5269272,
+        "lat": 23.0410761,
+        "state_code": "GJ",
+        "formatted": "Choco drama, Sargam Marg, Bodakdev, - 380054, Gujarat, India",
+        "address_line1": "Choco drama",
+        "address_line2": "Sargam Marg, Bodakdev, - 380054, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0410761,
+            "lon": 72.5269272,
+            "name": "Choco drama",
+            "osm_id": 10750415881,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "51ddd7dc2cb921524059b1259af6830a3740f00103f9010954c6800200000092030b43686f636f206472616d61"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5269272, 23.0410761]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghandi Cold Drink House",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ahmedabad",
+        "city": "Ahmedabad",
+        "postcode": "380001",
+        "suburb": "Manek Chowk",
+        "street": "Gandhi Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5828928,
+        "lat": 23.0246187,
+        "state_code": "GJ",
+        "formatted": "Ghandi Cold Drink House, Gandhi Road, Manek Chowk, Ahmedabad - 380001, Gujarat, India",
+        "address_line1": "Ghandi Cold Drink House",
+        "address_line2": "Gandhi Road, Manek Chowk, Ahmedabad - 380001, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "catering.cafe.ice_cream",
+          "catering.ice_cream"
+        ],
+        "details": [
+          "details.catering"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0246187,
+            "lon": 72.5828928,
+            "name": "Ghandi Cold Drink House",
+            "osm_id": 3306683246,
+            "amenity": "cafe",
+            "cuisine": "ice_cream",
+            "osm_type": "n"
+          }
+        },
+        "catering": {
+          "cuisine": "ice_cream"
+        },
+        "place_id": "51ba449a1d4e25524059bb5e3f694d063740f00103f9016efb17c5000000009203174768616e646920436f6c64204472696e6b20486f757365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5828928, 23.0246187]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The dark roast",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Vejalpur Taluka",
+        "state_district": "Ahmedabad",
+        "city": "Sarkhej",
+        "postcode": "380015",
+        "suburb": "Prahladnagar",
+        "street": "Service road - Sarkhej Gandhinagar Highway",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5033515,
+        "lat": 23.0124903,
+        "state_code": "GJ",
+        "formatted": "The dark roast, Service road - Sarkhej Gandhinagar Highway, Prahladnagar, Sarkhej - 380015, Gujarat, India",
+        "address_line1": "The dark roast",
+        "address_line2": "Service road - Sarkhej Gandhinagar Highway, Prahladnagar, Sarkhej - 380015, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.payment"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0124903,
+            "lon": 72.5033515,
+            "city": "Ahmedabad, Prahladnagar",
+            "name": "The dark roast",
+            "osm_id": 12590599051,
+            "street": "Service road - Sarkhej Gandhinagar Highway",
+            "amenity": "cafe",
+            "osm_type": "n",
+            "postcode": 380015,
+            "check_date": "2025-02-15",
+            "currency:XBT": "yes",
+            "payment:onchain": "yes",
+            "payment:lightning": "no",
+            "payment:lightning_contactless": "no"
+          }
+        },
+        "payment_options": {
+          "onchain": true,
+          "lightning": false,
+          "lightning_contactless": false
+        },
+        "place_id": "511fb935e936205240596904769032033740f00103f9018b4b75ee0200000092030e546865206461726b20726f617374"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5033515, 23.0124903]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cafe Coffee Day",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Vejalpur Taluka",
+        "state_district": "Ahmedabad",
+        "city": "Sarkhej",
+        "postcode": "380015",
+        "suburb": "Prahladnagar",
+        "street": "Service road - Sarkhej Gandhinagar Highway",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5073318,
+        "lat": 23.0245018,
+        "state_code": "GJ",
+        "formatted": "Cafe Coffee Day, Service road - Sarkhej Gandhinagar Highway, Prahladnagar, Sarkhej - 380015, Gujarat, India",
+        "address_line1": "Cafe Coffee Day",
+        "address_line2": "Service road - Sarkhej Gandhinagar Highway, Prahladnagar, Sarkhej - 380015, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "catering.cafe.coffee",
+          "catering.cafe.coffee_shop"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0245018,
+            "lon": 72.5073318,
+            "name": "Cafe Coffee Day",
+            "brand": "Cafe Coffee Day",
+            "osm_id": 4199023903,
+            "amenity": "cafe",
+            "cuisine": "coffee_shop",
+            "osm_type": "n",
+            "takeaway": "yes",
+            "brand:wikidata": "Q5017235"
+          }
+        },
+        "brand": "Cafe Coffee Day",
+        "brand_details": {
+          "wikidata": "Q5017235"
+        },
+        "facilities": {
+          "takeaway": true
+        },
+        "catering": {
+          "cuisine": "coffee_shop"
+        },
+        "place_id": "51224ecc1f782052405971b1fdbf45063740f00103f9011f0548fa0000000092030f4361666520436f6666656520446179"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5073318, 23.0245018]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "uno pizza",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5492178,
+        "lat": 23.042389,
+        "state_code": "GJ",
+        "formatted": "uno pizza, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "uno pizza",
+        "address_line2": "120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.042389,
+            "lon": 72.5492178,
+            "name": "uno pizza",
+            "osm_id": 4797416006,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "5163586a622623524059ccb56801da0a3740f00103f90146c2f21d01000000920309756e6f2070697a7a61"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5492178, 23.042389]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "quinches",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5490709,
+        "lat": 23.0416337,
+        "state_code": "GJ",
+        "formatted": "quinches, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "quinches",
+        "address_line2": "120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0416337,
+            "lon": 72.5490709,
+            "name": "quinches",
+            "osm_id": 4797416005,
+            "amenity": "cafe",
+            "cuisine": "pizza",
+            "osm_type": "n"
+          }
+        },
+        "catering": {
+          "cuisine": "pizza"
+        },
+        "place_id": "51dcab45fa232352405956e99381a80a3740f00103f90145c2f21d010000009203087175696e63686573"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5490709, 23.0416337]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Unlocked",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Ahmedabad",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Umashankar Joshi Marg",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5577346,
+        "lat": 23.033026,
+        "state_code": "GJ",
+        "formatted": "Unlocked, Umashankar Joshi Marg, Gulbai tekra, Ahmedabad - 380009, Gujarat, India",
+        "address_line1": "Unlocked",
+        "address_line2": "Umashankar Joshi Marg, Gulbai tekra, Ahmedabad - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.033026,
+            "lon": 72.5577346,
+            "name": "Unlocked",
+            "osm_id": 5329590125,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "5140b676ecb123524059eeea556474083740f00103f9016d17ab3d01000000920308556e6c6f636b6564"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5577346, 23.033026]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Cafe Date",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Vejalpur Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380059",
+        "suburb": "Mumatpura",
+        "street": "Ambli Bopal Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5018226,
+        "lat": 23.034043,
+        "state_code": "GJ",
+        "formatted": "The Cafe Date, Ambli Bopal Road, Mumatpura, - 380059, Gujarat, India",
+        "address_line1": "The Cafe Date",
+        "address_line2": "Ambli Bopal Road, Mumatpura, - 380059, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.034043,
+            "lon": 72.5018226,
+            "name": "The Cafe Date",
+            "osm_id": 7137331982,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "5132d989dc1d2052405961a8c30ab7083740f00103f9010e0b6ba90100000092030d54686520436166652044617465"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5018226, 23.034043]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "site",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380059",
+        "suburb": "Thaltej",
+        "street": "Sindhu Bhavan Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.4939609,
+        "lat": 23.0361683,
+        "state_code": "GJ",
+        "formatted": "site, Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "address_line1": "site",
+        "address_line2": "Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0362266551664,
+            "lon": 72.493973583149,
+            "name": "site",
+            "osm_id": 1375690863,
+            "amenity": "cafe",
+            "building": "yes",
+            "osm_type": "w"
+          }
+        },
+        "place_id": "519f2d60439d1f524059e72e6b2646093740f00102f9016f60ff510000000092030473697465"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.493973583149, 23.0362266551664]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Starbucks",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380054",
+        "suburb": "Bodakdev",
+        "street": "Service road - Sarkhej Gandhinagar Highway",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5107614,
+        "lat": 23.0319557,
+        "state_code": "GJ",
+        "formatted": "Starbucks, Service road - Sarkhej Gandhinagar Highway, Bodakdev, - 380054, Gujarat, India",
+        "address_line1": "Starbucks",
+        "address_line2": "Service road - Sarkhej Gandhinagar Highway, Bodakdev, - 380054, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "catering.cafe.coffee",
+          "catering.cafe.coffee_shop"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0319557,
+            "lon": 72.5107614,
+            "name": "Starbucks",
+            "brand": "Starbucks",
+            "branch": "Bodakdev",
+            "osm_id": 9292073779,
+            "amenity": "cafe",
+            "cuisine": "coffee_shop",
+            "website": "https://www.starbucks.in/",
+            "osm_type": "n",
+            "postcode": 380054,
+            "takeaway": "yes",
+            "official_name": "Starbucks Coffee",
+            "opening_hours": "Mo-Su 7:00-24:00",
+            "brand:wikidata": "Q37158"
+          }
+        },
+        "website": "https://www.starbucks.in/",
+        "opening_hours": "Mo-Su 7:00-24:00",
+        "brand": "Starbucks",
+        "brand_details": {
+          "wikidata": "Q37158"
+        },
+        "branch": "Bodakdev",
+        "name_other": {
+          "official_name": "Starbucks Coffee"
+        },
+        "facilities": {
+          "takeaway": true
+        },
+        "catering": {
+          "cuisine": "coffee_shop"
+        },
+        "place_id": "51ca439550b020524059b96bae3f2e083740f00103f90133cbd92902000000920309537461726275636b73"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5107614, 23.0319557]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nescafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Vejalpur Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380052",
+        "suburb": "Panjrapole",
+        "street": "Gujarat University Internal Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5443257,
+        "lat": 23.0371357,
+        "state_code": "GJ",
+        "formatted": "Nescafe, Gujarat University Internal Road, Panjrapole, - 380052, Gujarat, India",
+        "address_line1": "Nescafe",
+        "address_line2": "Gujarat University Internal Road, Panjrapole, - 380052, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0371357,
+            "lon": 72.5443257,
+            "name": "Nescafe",
+            "osm_id": 4319362053,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "51d4f7753bd6225240599a03a9b981093740f00103f901053c7401010000009203074e657363616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5443257, 23.0371357]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Gyan Café",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "city": "Ognaj",
+        "postcode": "380081",
+        "suburb": "Bhagvat",
+        "street": "SG Highway",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5379754,
+        "lat": 23.1048411,
+        "state_code": "GJ",
+        "formatted": "The Gyan Café, SG Highway, Bhagvat, Ognaj - 380081, Gujarat, India",
+        "address_line1": "The Gyan Café",
+        "address_line2": "SG Highway, Bhagvat, Ognaj - 380081, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.1048411,
+            "lon": 72.5379754,
+            "name": "The Gyan Café",
+            "osm_id": 11773753701,
+            "address": "Cross Road, Devnagar, Ahmedabad, Gujarat 382481",
+            "amenity": "cafe",
+            "website": "https://thegyancafe.com",
+            "osm_type": "n"
+          }
+        },
+        "website": "https://thegyancafe.com",
+        "place_id": "515c435f306e22524059d4c6c7ddd61a3740f00103f9016539c5bd0200000092030e546865204779616e20436166c3a9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5379754, 23.1048411]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "cabana lounge",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380054",
+        "suburb": "Bodakdev",
+        "street": "Pakwan Flyover",
+        "housenumber": "0",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5061396,
+        "lat": 23.0355672,
+        "state_code": "GJ",
+        "formatted": "cabana lounge, 0, Pakwan Flyover, Bodakdev, - 380054, Gujarat, India",
+        "address_line1": "cabana lounge",
+        "address_line2": "0, Pakwan Flyover, Bodakdev, - 380054, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering",
+          "details.contact",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0355672,
+            "lon": 72.5061396,
+            "city": "ahmedabad",
+            "name": "cabana lounge",
+            "phone": "+919998822297",
+            "osm_id": 6649963089,
+            "street": "behind bogarosa, rajpath club, bodakdev.",
+            "amenity": "cafe",
+            "cuisine": "pizza;italian;coffee_shop;indian",
+            "delivery": "yes",
+            "osm_type": "n",
+            "postcode": 380054,
+            "housenumber": 0,
+            "outdoor_seating": "yes",
+            "air_conditioning": "yes"
+          }
+        },
+        "contact": {
+          "phone": "+919998822297"
+        },
+        "facilities": {
+          "air_conditioning": true,
+          "outdoor_seating": true,
+          "delivery": true
+        },
+        "catering": {
+          "cuisine": "pizza;italian;coffee_shop;indian"
+        },
+        "place_id": "51794d599764205240596fcf98ee1a093740f00103f90151625e8c0100000092030d636162616e61206c6f756e6765"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5061396, 23.0355672]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zen Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "120 Feet Ring Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5494261,
+        "lat": 23.0362229,
+        "state_code": "GJ",
+        "formatted": "Zen Cafe, 120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Zen Cafe",
+        "address_line2": "120 Feet Ring Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "internet_access",
+          "internet_access.free",
+          "wheelchair",
+          "wheelchair.yes"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0362229,
+            "lon": 72.5494261,
+            "name": "Zen Cafe",
+            "osm_id": 3239361169,
+            "amenity": "cafe",
+            "cuisine": "coffee;snack",
+            "smoking": "yes",
+            "osm_type": "n",
+            "wheelchair": "yes",
+            "opening_hours": "16:00-20:00",
+            "internet_access": "no",
+            "internet_access:fee": "no"
+          }
+        },
+        "opening_hours": "16:00-20:00",
+        "facilities": {
+          "internet_access": false,
+          "wheelchair": true,
+          "smoking": true
+        },
+        "catering": {
+          "cuisine": "coffee;snack"
+        },
+        "place_id": "5168c416cc2923524059c4dd6ae745093740f00103f90191ba14c1000000009203085a656e2043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5494261, 23.0362229]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Relief Cyber Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ahmedabad",
+        "city": "Ahmedabad",
+        "postcode": "380001",
+        "suburb": "Manek Chowk",
+        "street": "Relief Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5830356,
+        "lat": 23.0263181,
+        "state_code": "GJ",
+        "formatted": "Relief Cyber Cafe, Relief Road, Manek Chowk, Ahmedabad - 380001, Gujarat, India",
+        "address_line1": "Relief Cyber Cafe",
+        "address_line2": "Relief Road, Manek Chowk, Ahmedabad - 380001, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "internet_access"
+        ],
+        "details": [
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0263181,
+            "lon": 72.5830356,
+            "name": "Relief Cyber Cafe",
+            "osm_id": 3306683649,
+            "amenity": "cafe",
+            "osm_type": "n",
+            "internet_access": "yes",
+            "internet_access:fee": "yes"
+          }
+        },
+        "facilities": {
+          "internet_access": true
+        },
+        "place_id": "51d7998c745025524059f9ca72c8bc063740f00103f90101fd17c50000000092031152656c6965662043796265722043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5830356, 23.0263181]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "In-Garden Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Vejalpur Taluka",
+        "state_district": "Ahmedabad",
+        "city": "Sarkhej",
+        "postcode": "380051",
+        "suburb": "Prahladnagar",
+        "street": "Garden Enterance",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5062163,
+        "lat": 23.0122064,
+        "state_code": "GJ",
+        "formatted": "In-Garden Cafe, Garden Enterance, Prahladnagar, Sarkhej - 380051, Gujarat, India",
+        "address_line1": "In-Garden Cafe",
+        "address_line2": "Garden Enterance, Prahladnagar, Sarkhej - 380051, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0122064,
+            "lon": 72.5062163,
+            "name": "In-Garden Cafe",
+            "osm_id": 5407346983,
+            "amenity": "cafe",
+            "osm_type": "n",
+            "outdoor_seating": "yes"
+          }
+        },
+        "facilities": {
+          "outdoor_seating": true
+        },
+        "place_id": "51f04c0dd9652052405949cd68f51f033740f00103f90127914d420100000092030e496e2d47617264656e2043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5062163, 23.0122064]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cafe Coffee Day",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "university cycle path",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5493907,
+        "lat": 23.0312796,
+        "state_code": "GJ",
+        "formatted": "Cafe Coffee Day, university cycle path, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Cafe Coffee Day",
+        "address_line2": "university cycle path, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0312796,
+            "lon": 72.5493907,
+            "name": "Cafe Coffee Day",
+            "osm_id": 1313805179,
+            "amenity": "cafe",
+            "osm_type": "n",
+            "cost:coffee": "$2"
+          }
+        },
+        "place_id": "51804e9c3729235240592f089bf001083740f00103f9017b134f4e0000000092030f4361666520436f6666656520446179"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5493907, 23.0312796]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coffee Stand-CG Road",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Chimanlal Girdharlal Road",
+        "housenumber": "1",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5611735,
+        "lat": 23.0360509,
+        "state_code": "GJ",
+        "formatted": "Coffee Stand-CG Road, 1, Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Coffee Stand-CG Road",
+        "address_line2": "1, Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe",
+          "internet_access",
+          "internet_access.for_customers"
+        ],
+        "details": [
+          "details",
+          "details.catering",
+          "details.contact",
+          "details.facilities",
+          "details.payment"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0360509,
+            "lon": 72.5611735,
+            "city": "Ahmedabad",
+            "name": "Coffee Stand-CG Road",
+            "email": "coffeestandbbc@gmail.com",
+            "level": 2,
+            "phone": "+919726323358",
+            "osm_id": 8039346176,
+            "street": "Swastik Cross Road /Swastik Society Road / Swastik X Road",
+            "amenity": "cafe",
+            "country": "IN",
+            "cuisine": "pizza;coffee_shop;sandwich;italian;ice_cream;regional;mexican",
+            "capacity": 50,
+            "delivery": "yes",
+            "osm_type": "n",
+            "postcode": 380009,
+            "takeaway": "yes",
+            "description": "Freshly Brewed Coffee and delicious food",
+            "housenumber": 1,
+            "payment:cash": "yes",
+            "payment:visa": "yes",
+            "opening_hours": "24/7",
+            "payment:cards": "yes",
+            "payment:coins": "yes",
+            "internet_access": "wlan",
+            "outdoor_seating": "yes",
+            "payment:maestro": "yes",
+            "air_conditioning": "yes",
+            "payment:mastercard": "yes",
+            "internet_access:fee": "customers",
+            "payment:contactless": "yes",
+            "payment:debit_cards": "yes",
+            "payment:american_express": "yes"
+          }
+        },
+        "opening_hours": "24/7",
+        "description": "Freshly Brewed Coffee and delicious food",
+        "contact": {
+          "phone": "+919726323358",
+          "email": "coffeestandbbc@gmail.com"
+        },
+        "facilities": {
+          "internet_access": true,
+          "air_conditioning": true,
+          "outdoor_seating": true,
+          "takeaway": true,
+          "delivery": true
+        },
+        "payment_options": {
+          "cash": true,
+          "visa": true,
+          "cards": true,
+          "coins": true,
+          "maestro": true,
+          "mastercard": true,
+          "contactless": true,
+          "debit_cards": true,
+          "american_express": true
+        },
+        "catering": {
+          "cuisine": "pizza;coffee_shop;sandwich;italian;ice_cream;regional;mexican",
+          "capacity": 50
+        },
+        "place_id": "5170784144ea23524059ca7dbca13a093740f00103f90100b02edf01000000920314436f66666565205374616e642d434720526f6164"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5611735, 23.0360509]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrista, Vijay 4 Roads",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Drive-in Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5494685,
+        "lat": 23.0427079,
+        "state_code": "GJ",
+        "formatted": "Barrista, Vijay 4 Roads, Drive-in Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Barrista, Vijay 4 Roads",
+        "address_line2": "Drive-in Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0427079,
+            "lon": 72.5494685,
+            "name": "Barrista, Vijay 4 Roads",
+            "osm_id": 1313805178,
+            "amenity": "cafe",
+            "osm_type": "n",
+            "cost:coffee": "$2"
+          }
+        },
+        "place_id": "51a96bed7d2a23524059e5c7a9e7ee0a3740f00103f9017a134f4e0000000092031742617272697374612c2056696a6179203420526f616473"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5494685, 23.0427079]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Authentic cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ahmedabad",
+        "city": "Ahmedabad",
+        "postcode": "380001",
+        "suburb": "Dariyapur",
+        "street": "Saminarayan Mandir Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5883477,
+        "lat": 23.0319107,
+        "state_code": "GJ",
+        "formatted": "Authentic cafe, Saminarayan Mandir Road, Dariyapur, Ahmedabad - 380001, Gujarat, India",
+        "address_line1": "Authentic cafe",
+        "address_line2": "Saminarayan Mandir Road, Dariyapur, Ahmedabad - 380001, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [
+          "details.catering"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0319107,
+            "lon": 72.5883477,
+            "name": "Authentic cafe",
+            "osm_id": 10225625719,
+            "amenity": "cafe",
+            "cuisine": "indian",
+            "osm_type": "n"
+          }
+        },
+        "catering": {
+          "cuisine": "indian"
+        },
+        "place_id": "51518b1c7da72552405979e4b44c2b083740f00103f90177aa7e610200000092030e41757468656e7469632063616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5883477, 23.0319107]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bean Box Cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380059",
+        "suburb": "Thaltej",
+        "street": "Sindhu Bhavan Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.4854863,
+        "lat": 23.0451215,
+        "state_code": "GJ",
+        "formatted": "Bean Box Cafe, Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "address_line1": "Bean Box Cafe",
+        "address_line2": "Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0451215,
+            "lon": 72.4854863,
+            "name": "Bean Box Cafe",
+            "osm_id": 8847682612,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "51fd492135121f524059b2d826158d0b3740f00103f90134ec5c0f0200000092030d4265616e20426f782043616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.4854863, 23.0451215]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Upper crust cafe",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380054",
+        "suburb": "Bodakdev",
+        "street": "Sargam Marg",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5269296,
+        "lat": 23.0410843,
+        "state_code": "GJ",
+        "formatted": "Upper crust cafe, Sargam Marg, Bodakdev, - 380054, Gujarat, India",
+        "address_line1": "Upper crust cafe",
+        "address_line2": "Sargam Marg, Bodakdev, - 380054, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "catering",
+          "catering.cafe",
+          "internet_access",
+          "internet_access.free"
+        ],
+        "details": [
+          "details.catering",
+          "details.facilities"
+        ],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.04108435,
+            "lon": 72.52692955,
+            "name": "Upper crust cafe",
+            "osm_id": 367198356,
+            "amenity": "cafe",
+            "smoking": "no",
+            "building": "yes",
+            "osm_type": "w",
+            "internet_access": "no",
+            "outdoor_seating": "no",
+            "internet_access:fee": "no"
+          }
+        },
+        "facilities": {
+          "internet_access": false,
+          "smoking": false,
+          "outdoor_seating": false
+        },
+        "place_id": "51f122b836b9215240599ea00381840a3740f00102f9019400e3150000000092031055707065722063727573742063616665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.52692955, 23.04108435]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cafe udipi richi",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Gulbai tekra",
+        "street": "Chimanlal Girdharlal Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5600295,
+        "lat": 23.0320819,
+        "state_code": "GJ",
+        "formatted": "Cafe udipi richi, Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "Cafe udipi richi",
+        "address_line2": "Chimanlal Girdharlal Road, Gulbai tekra, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0320819,
+            "lon": 72.5600295,
+            "name": "Cafe udipi richi",
+            "osm_id": 5340470022,
+            "street": "Chimanlal Girdharlal Road",
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "51e5d2f885d723524059264bf78436083740f00103f901061b513e0100000092031043616665207564697069207269636869"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5600295, 23.0320819]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380043",
+        "suburb": "Kochrab",
+        "street": "Sabarmati Riverfront Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5696379,
+        "lat": 23.0059096,
+        "state_code": "GJ",
+        "formatted": "Sabarmati Riverfront Road, Kochrab, - 380043, Gujarat, India",
+        "address_line1": "Sabarmati Riverfront Road",
+        "address_line2": "Kochrab, - 380043, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0059096,
+            "lon": 72.56963795,
+            "osm_id": 1214151893,
+            "amenity": "cafe",
+            "building": "yes",
+            "osm_type": "w"
+          }
+        },
+        "place_id": "51de73bbf2742452405981bba24a83013740f00102f901d57c5e4800000000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.56963795, 23.0059096]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Deshi Chulha Non-veg",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380007",
+        "suburb": "Ambawadi",
+        "street": "Bhudarpura Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5508007,
+        "lat": 23.0158336,
+        "state_code": "GJ",
+        "formatted": "Deshi Chulha Non-veg, Bhudarpura Road, Ambawadi, Navrangpura - 380007, Gujarat, India",
+        "address_line1": "Deshi Chulha Non-veg",
+        "address_line2": "Bhudarpura Road, Ambawadi, Navrangpura - 380007, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0158336,
+            "lon": 72.5508007,
+            "name": "Deshi Chulha Non-veg",
+            "osm_id": 8847682611,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "514a47945140235240598e2dbaab0d043740f00103f90133ec5c0f020000009203144465736869204368756c6861204e6f6e2d766567"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5508007, 23.0158336]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "chocolate room",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "SabarmatiTaluka",
+        "state_district": "Ahmedabad",
+        "city": "Navrangpura",
+        "postcode": "380009",
+        "suburb": "Usmanpura",
+        "street": "Commerce College Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.5617312,
+        "lat": 23.0358422,
+        "state_code": "GJ",
+        "formatted": "chocolate room, Commerce College Road, Usmanpura, Navrangpura - 380009, Gujarat, India",
+        "address_line1": "chocolate room",
+        "address_line2": "Commerce College Road, Usmanpura, Navrangpura - 380009, Gujarat, India",
+        "categories": [
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0358422,
+            "lon": 72.5617312,
+            "name": "chocolate room",
+            "osm_id": 3776238978,
+            "amenity": "cafe",
+            "osm_type": "n"
+          }
+        },
+        "place_id": "5124496b67f32352405913d154f42c093740f00103f90182d514e10000000092030e63686f636f6c61746520726f6f6d"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.5617312, 23.0358422]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camilo Coffee",
+        "country": "India",
+        "country_code": "in",
+        "state": "Gujarat",
+        "county": "Ghatlodiya Taluka",
+        "state_district": "Ahmedabad",
+        "postcode": "380059",
+        "suburb": "Thaltej",
+        "street": "Sindhu Bhavan Road",
+        "iso3166_2": "IN-GJ",
+        "lon": 72.491701,
+        "lat": 23.0454813,
+        "state_code": "GJ",
+        "formatted": "Camilo Coffee, Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "address_line1": "Camilo Coffee",
+        "address_line2": "Sindhu Bhavan Road, Thaltej, - 380059, Gujarat, India",
+        "categories": [
+          "building",
+          "building.catering",
+          "catering",
+          "catering.cafe"
+        ],
+        "details": [],
+        "datasource": {
+          "sourcename": "openstreetmap",
+          "attribution": "© OpenStreetMap contributors",
+          "license": "Open Database License",
+          "url": "https://www.openstreetmap.org/copyright",
+          "raw": {
+            "lat": 23.0454704088986,
+            "lon": 72.4916959445528,
+            "name": "Camilo Coffee",
+            "osm_id": 1211760600,
+            "amenity": "cafe",
+            "building": "yes",
+            "osm_type": "w"
+          }
+        },
+        "place_id": "518a5b44f2771f524059af27dff2a30b3740f00102f901d8ff39480000000092030d43616d696c6f20436f66666565"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [72.4916959445528, 23.0454704088986]
+      }
+    }
+  ]
+}
