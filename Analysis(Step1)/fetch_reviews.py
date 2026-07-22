@@ -1,72 +1,114 @@
 import pandas as pd
-import json
-import os
-import requests
-import re
+from urllib.parse import quote_plus
+from playwright.sync_api import sync_playwright
 
-# SETUP FILES
-INPUT_FILE = 'cafes_ahmedabad_cleaned.csv'
-OUTPUT_FILE = 'cafes_ahmedabad_with_reviews.csv'
-
-if not os.path.exists(INPUT_FILE):
-    raise FileNotFoundError(f"Could not find {INPUT_FILE}!")
+# 1. Load your full dataset
+INPUT_FILE = "cafe_names.csv"
+OUTPUT_FILE = "all_cafe_reviews.csv"
 
 df = pd.read_csv(INPUT_FILE)
-if 'Reviews_Text' not in df.columns:
-    df['Reviews_Text'] = ""
 
-print(f"📊 Dataset Loaded: {len(df)} cafes identified.")
-print("🌐 Bypassing Google API restrictions using direct web text vectors...")
+# REMOVED [:5] -> NOW LOADS ALL CAFES IN YOUR FILE!
+cafe_list = df["Display Name"].dropna().tolist() 
 
-def fetch_reviews_via_web(cafe_name, address):
-    # We query the public backend endpoint that maps to business review cards
-    search_query = f"{cafe_name} {address}"
-    url = "https://www.google.com/maps/preview/review"
-    
-    # We simulate a completely standard browser request context
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (Windows NT 10.0; Win64; x64)"
-    }
-    
-    # Standard query params for grabbing public review text snippets
-    params = {
-        "authuser": 0,
-        "hl": "en",
-        "gl": "in",
-        "pb": f"!1m2!1y12345!2y67890!2m1!2i1!3m1!2s{search_query}!4m1!3i5"
-    }
-    
-    try:
-        response = requests.get(url, headers=headers, params=params, timeout=10)
-        if response.status_code == 200:
-            # Clean up the raw text layout response strings
-            raw_text = response.text
-            # Using regex to quickly pull out text within quotes (capturing real reviews sentences)
-            reviews = re.findall(r'"([^"\\]*(?:\\.[^"\\]*)*)"', raw_text)
-            
-            # Filter clean text sentences that look like true paragraphs (> 20 chars)
-            clean_blocks = [r.replace('\\n', ' ').strip() for r in reviews if len(r) > 25 and not r.startswith('http')]
-            
-            # Return top 5 unique text fragments found
-            unique_blocks = list(set(clean_blocks))[:5]
-            if unique_blocks:
-                return " [REVIEW BREAK] ".join(unique_blocks)
+results = []
+
+print(f"🚀 Starting full run for {len(cafe_list)} cafes...")
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=False)
+    page = browser.new_page()
+
+    for idx, cafe in enumerate(cafe_list, 1):
+        clean_name = str(cafe).split("|")[0].strip()
+        search_term = f"{clean_name} Ahmedabad"
+        
+        print(f"\n[{idx}/{len(cafe_list)}] Processing: {search_term}")
+        
+        url = f"https://www.google.com/maps/search/{quote_plus(search_term)}"
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=25000)
+            page.wait_for_timeout(2500)
+
+            # Step A: Click first place if list view opens
+            first_card = page.locator("a[href*='/maps/place/']").first
+            if first_card.count() > 0:
+                first_card.click()
+                page.wait_for_timeout(2500)
+
+            # Step B: Click "Reviews" Tab
+            reviews_tab = page.locator("button[role='tab']:has-text('Reviews'), button:has-text('Reviews')").first
+            if reviews_tab.count() > 0:
+                reviews_tab.click()
+                page.wait_for_timeout(2000)
+
+            # Step C: Scroll down to trigger loading
+            review_panel = page.locator("div.m6QEbc[role='region'], div[role='main']").first
+            if review_panel.count() > 0:
+                review_panel.evaluate("node => node.scrollTop = node.scrollHeight")
+                page.wait_for_timeout(1500)
+
+            # Step D: Extract cards safely using data attributes
+            review_cards = page.locator("div[data-review-id]").all()
+            if not review_cards:
+                review_cards = page.locator("div.jftiS").all()
+
+            if not review_cards:
+                print(f"⚠️ No reviews found for '{clean_name}'")
+                results.append({
+                    "Cafe Name": cafe,
+                    "Review Text": "No reviews found for this cafe / website unavailable"
+                })
+                continue
+
+            extracted_count = 0
+            seen_texts = set()  # 👈 DEDUPLICATION FIX: Tracks unique text to prevent duplicates!
+
+            for card in review_cards:
+                # Click 'More' on truncated text
+                more_button = card.locator("button:has-text('More')")
+                if more_button.count() > 0:
+                    try:
+                        more_button.first.click(timeout=800)
+                        page.wait_for_timeout(200)
+                    except Exception:
+                        pass
+
+                full_card_text = card.inner_text().strip()
+                lines = [line.strip() for line in full_card_text.split("\n") if len(line.strip()) > 15]
                 
-        return "No text snippets extracted via web stream."
-    except Exception as e:
-        return f"Stream error: {str(e)}"
+                review_body = "No written review text provided (Rating only)"
+                for line in lines:
+                    if not any(skip_word in line for skip_word in ["Local Guide", "reviews", "ago", "Response from"]):
+                        review_body = line
+                        break
 
-print("\n--- Running Test Run on First 3 Rows ---")
-for index, row in df.head(3).iterrows():
-    name = row['Display Name']
-    addr = row['Formatted Address']
-    
-    print(f"🔄 Fetching data strings for: {name}")
-    extracted_text = fetch_reviews_via_web(name, addr)
-    
-    df.at[index, 'Reviews_Text'] = extracted_text
-    print(f"   💬 Result Found: {extracted_text[:120]}...\n")
+                # ONLY ADD IF NOT SEEN BEFORE
+                if review_body not in seen_texts:
+                    seen_texts.add(review_body)
+                    results.append({
+                        "Cafe Name": cafe,
+                        "Review Text": review_body
+                    })
+                    extracted_count += 1
+                    
+                if extracted_count >= 5:  # Pull up to 5 unique reviews per cafe
+                    break
 
-# Save a preview file
-df.head(3).to_csv(OUTPUT_FILE, index=False)
-print(f"💾 Snapshot output saved to: {OUTPUT_FILE}")
+            print(f" Saved {extracted_count} unique review(s).")
+
+        except Exception as e:
+            print(f"❌ Error processing '{clean_name}': {e}")
+            results.append({
+                "Cafe Name": cafe,
+                "Review Text": "No reviews found for this cafe / website unavailable"
+            })
+
+        # 💾 SAVE PROGRESS EVERY 10 CAFES (Prevents data loss during long runs)
+        if idx % 10 == 0 or idx == len(cafe_list):
+            pd.DataFrame(results).to_csv(OUTPUT_FILE, index=False, encoding="utf-8-sig")
+            print(f"💾 Progress saved ({idx}/{len(cafe_list)} completed) -> '{OUTPUT_FILE}'")
+
+    browser.close()
+
+print(f"\n🎉 Done! All reviews saved to '{OUTPUT_FILE}'.")
